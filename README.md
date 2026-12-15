@@ -231,8 +231,6 @@ cd ClientEcho
 
 This project was developed collaboratively as a team project.
 
-Add your team members' names and GitHub profiles here.
-
 ---
 
 ## 📚 Learning Outcomes
